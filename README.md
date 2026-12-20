@@ -1,4 +1,4 @@
-# Montaihealth
+# Montai
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Montaihealth is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Montai leverages artificial intelligence and nature’s chemistry to discover breakthrough oral medicines for chronic inflammatory diseases. The company focuses on AI‑powered drug discovery for complex biology, aiming to develop novel oral therapeutics for chronic inflammatory conditions.
 
-**Areas:** Company
+**Areas:** AI · Drug Discovery · Biotechnology · Healthcare · Therapeutics
 
-## Montaihealth on APIs.io
+## Montai on APIs.io
 
-Everything profiled for Montaihealth is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/montaihealth/](https://apis.io/providers/montaihealth/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Montai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/montaihealth/](https://apis.io/providers/montaihealth/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,28 +80,30 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Montaihealth Domain Security](https://apis.io/security/montaihealth/montaihealth-domain-security/)
+- [Montai Domain Security](https://apis.io/security/montaihealth/montaihealth-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/montaihealth)
+- [Website](https://www.montai.com)
+- [Terms of service](https://www.montai.com/terms-of-use/)
+- [Privacy policy](https://www.montai.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-16
+**Kin Score 8.2** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 3.7** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -129,10 +131,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
-| Markdown Negotiation | na |
+| Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/montaihealth/](https://apis.io/providers/montaihealth/).
 
@@ -140,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Montaihealth: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Montai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
